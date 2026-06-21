@@ -1,0 +1,7 @@
+{
+    "require": {
+        "smalot/pdfparser": "^2.10",
+        "phpoffice/phpspreadsheet": "^3.0",
+        "dompdf/dompdf": "^2.0"
+    }
+}
